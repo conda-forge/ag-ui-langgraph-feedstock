@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.0"
+  version: "0.2.0"
 
 package:
   name: ag-ui-langgraph
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/ag-ui-langgraph/ag_ui_langgraph-${{ version }}.tar.gz
-  sha256: faa6b6dc4e7452f8a94f74ad6960b7f1333554fdcb6ea28e08484e83f9cbe6e8
+  sha256: 1e8c96f71af2089d5d89e057390532f84f453ee50d297caddfc356229c9ef4df
 
 build:
   number: 0
